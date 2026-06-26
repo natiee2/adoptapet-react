@@ -1,0 +1,94 @@
+#root {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6fb;
+  color: #222;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 30px auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 5px;
+}
+
+h3 {
+  color: #b91c1c;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+  background: #6d5dfc;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5146c9;
+}
+
+input {
+  margin: 15px 0;
+  padding: 10px;
+  width: 260px;
+  border: 1px solid #aaa;
+  border-radius: 10px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 18px auto;
+  max-width: 520px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  border-left: 8px solid #999;
+}
+
+.card.perro {
+  border-left-color: #3b82f6;
+}
+
+.card.gato {
+  border-left-color: #a855f7;
+}
+
+.card.otro {
+  border-left-color: #22c55e;
+}
+
+.card h2 {
+  margin-top: 8px;
+  color: #111827;
+}
+
+.urgente {
+  display: inline-block;
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+li {
+  margin: 4px 0;
+}  
+

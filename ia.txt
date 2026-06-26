@@ -1,0 +1,3 @@
+Se utilizó copilot como herramienta de apoyo para comprender React, resolver dudas de programación, corregir errores durante el desarrollo del proyecto y recibir orientación sobre la estructura de los componentes.
+
+Todo el código fue revisado, probado y adaptado antes de ser incorporado al proyecto final.
